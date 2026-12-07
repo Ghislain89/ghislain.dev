@@ -14,13 +14,13 @@
     "export:api": "slidev export api.md --output exports/playwright-api-testing.pdf"
   },
   "dependencies": {
-    "@slidev/cli": "53.2.0"
+    "@slidev/cli": "53.2.1"
   },
   "devDependencies": {
     "@iconify-json/la": "^1.2.0",
     "@iconify-json/logos": "^1.2.21",
-    "@iconify-json/simple-icons": "^1.2.104",
-    "playwright-chromium": "^1.65.1"
+    "@iconify-json/simple-icons": "^1.2.105",
+    "playwright-chromium": "^1.65.2"
   },
   "license": "CC-BY-NC-SA-4.0"
 }
