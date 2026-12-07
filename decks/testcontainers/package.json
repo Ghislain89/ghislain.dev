@@ -10,8 +10,8 @@
   },
   "devDependencies": {
     "@iconify-json/logos": "^1.2.21",
-    "@iconify-json/simple-icons": "^1.2.104",
-    "@slidev/cli": "^53.2.0",
-    "playwright-chromium": "^1.65.1"
+    "@iconify-json/simple-icons": "^1.2.105",
+    "@slidev/cli": "^53.2.1",
+    "playwright-chromium": "^1.65.2"
   }
 }
