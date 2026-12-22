@@ -1,0 +1,375 @@
+/*
+ * Andon Board / Factory Telemetry — deck-local design system for test-the-factory.
+ * Overrides the shared Tokyo Night tokens & styles without touching ../../theme.
+ */
+
+:root {
+  --tn-bg: #101112;
+  --tn-bg-dark: #141618;
+  --tn-surface: #181a1d;
+  --tn-border: #26292c;
+  --tn-fg: #d6d3cd;
+  --tn-fg-bright: #f2efe9;
+  --tn-fg-dim: #9a9da3;
+  --tn-muted: #767a81;
+
+  --tn-blue: #f2efe9;
+  --tn-cyan: #e5a93c;
+  --tn-teal: #cbd5e1;
+  --tn-magenta: #f59e0b;
+  --tn-pink: #ef4444;
+  --tn-red: #ef4444;
+  --tn-orange: #f59e0b;
+  --tn-yellow: #f59e0b;
+  --tn-lamp: #f59e0b;
+  --tn-green: #22c55e;
+
+  --tn-neon: none;
+
+  --andon-bg: #101112;
+  --andon-panel: #141618;
+  --andon-line: #26292c;
+  --andon-line-strong: #383c42;
+  --andon-ink: #f2efe9;
+  --andon-muted: #8b8e93;
+  --andon-amber: #f59e0b;
+  --andon-red: #ef4444;
+  --andon-green: #22c55e;
+
+  --slidev-theme-primary: #f59e0b;
+  --slidev-code-background: #141618;
+  --slidev-code-radius: 0px;
+}
+
+#slide-content {
+  background: var(--andon-bg) !important;
+  color: var(--tn-fg);
+}
+
+.slidev-layout {
+  color: var(--tn-fg);
+  padding: 2.25rem 3rem;
+}
+
+/* Headings: crisp bone-white, tight tracking, ZERO rainbow underline */
+.slidev-layout h1 {
+  color: var(--andon-ink);
+  font-size: 2.15rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin-bottom: 0.5rem;
+}
+
+.slidev-layout h2 {
+  color: var(--andon-ink);
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.slidev-layout h3 {
+  color: var(--andon-ink);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.slidev-layout > h1::after,
+.slidev-layout > h2:first-child::after,
+.tn-cols > div > h1::after,
+.tn-cols > div > h2:first-child::after,
+.tn-presenter > div > h1::after,
+.tn-presenter > div > h2:first-child::after,
+.tn-sign h1::after,
+.tn-heading h1::after {
+  display: none !important;
+  content: none !important;
+}
+
+.slidev-layout strong {
+  color: var(--andon-ink);
+  font-weight: 600;
+}
+
+.slidev-layout strong.text-\$tn-green { color: var(--tn-green) !important; }
+.slidev-layout strong.text-\$tn-red { color: var(--tn-red) !important; }
+.slidev-layout strong.text-\$tn-orange { color: var(--tn-orange) !important; }
+.slidev-layout strong.text-\$tn-fg-bright { color: var(--tn-fg-bright) !important; }
+
+.slidev-layout em {
+  color: var(--andon-amber);
+  font-style: italic;
+}
+
+.slidev-layout a {
+  color: var(--andon-amber);
+  text-decoration: underline;
+  text-decoration-color: rgba(245, 158, 11, 0.4);
+  text-underline-offset: 3px;
+}
+
+.slidev-layout a:hover {
+  text-decoration-color: var(--andon-amber);
+}
+
+.slidev-layout li::marker {
+  color: var(--andon-amber);
+}
+
+.slidev-layout img {
+  border-radius: 0 !important;
+}
+
+/* Inline code & code blocks: sharp industrial edges */
+.slidev-layout :not(pre) > code {
+  color: var(--andon-ink);
+  background: #1b1e22;
+  border: 1px solid #2b2f35;
+  border-radius: 0;
+  padding: 0.08em 0.35em;
+  font-size: 0.86em;
+}
+
+.slidev-layout pre.slidev-code,
+.slidev-layout .slidev-code.shiki {
+  background: #141618 !important;
+  border: 1px solid var(--andon-line) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Tables */
+.slidev-layout table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.slidev-layout th {
+  color: var(--andon-muted);
+  background: transparent;
+  border-top: 1px solid var(--andon-line-strong);
+  border-bottom: 1px solid var(--andon-line-strong);
+  font-family: var(--tn-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.55rem 0.75rem;
+}
+
+.slidev-layout td {
+  border-bottom: 1px solid var(--andon-line);
+  padding: 0.65rem 0.75rem;
+  color: var(--tn-fg);
+}
+
+/* Telemetry top bar used on content slides */
+.andon-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--andon-line);
+  padding-bottom: 0.55rem;
+  margin-bottom: 1.15rem;
+  font-family: var(--tn-font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--andon-muted);
+}
+
+.andon-bar .amber {
+  color: var(--andon-amber);
+}
+
+.andon-bar .red {
+  color: var(--andon-red);
+}
+
+.andon-bar .green {
+  color: var(--andon-green);
+}
+
+/* Sharp structural grid panels (hairlines only, no floating rounded cards) */
+.andon-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid var(--andon-line);
+  border-bottom: 1px solid var(--andon-line);
+}
+
+.andon-grid-2 > div {
+  padding: 1.15rem 1.4rem;
+  border-right: 1px solid var(--andon-line);
+}
+
+.andon-grid-2 > div:nth-child(odd) {
+  padding-left: 0;
+}
+
+.andon-grid-2 > div:nth-child(even) {
+  border-right: none;
+  padding-right: 0;
+}
+
+.andon-grid-2.rows > div:nth-child(1),
+.andon-grid-2.rows > div:nth-child(2) {
+  border-bottom: 1px solid var(--andon-line);
+}
+
+.andon-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--andon-line);
+  border-bottom: 1px solid var(--andon-line);
+}
+
+.andon-grid-3 > div {
+  padding: 1.15rem 1.35rem;
+  border-right: 1px solid var(--andon-line);
+}
+
+.andon-grid-3 > div:first-child {
+  padding-left: 0;
+}
+
+.andon-grid-3 > div:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.andon-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--andon-line);
+  border-bottom: 1px solid var(--andon-line);
+}
+
+.andon-grid-4 > div {
+  padding: 1.25rem 1.15rem;
+  border-right: 1px solid var(--andon-line);
+}
+
+.andon-grid-4 > div:first-child {
+  padding-left: 0;
+}
+
+.andon-grid-4 > div:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+/* Hairline rows */
+.andon-row {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--andon-line);
+}
+
+.andon-row:first-child {
+  border-top: 1px solid var(--andon-line);
+}
+
+/* Monospace tag */
+.andon-tag {
+  font-family: var(--tn-font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--andon-amber);
+}
+
+.andon-tag.red { color: var(--andon-red); }
+.andon-tag.green { color: var(--andon-green); }
+.andon-tag.muted { color: var(--andon-muted); }
+
+/* Vertical pipeline rail (Slide 12) */
+.andon-pipe {
+  border-left: 1px solid #35393e;
+  margin-left: 0.45rem;
+  padding-left: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.andon-node {
+  position: relative;
+}
+
+.andon-node::before {
+  content: '';
+  position: absolute;
+  left: -1.66rem;
+  top: 0.3rem;
+  width: 0.58rem;
+  height: 0.58rem;
+  background: var(--andon-bg);
+  border: 2px solid var(--andon-amber);
+}
+
+.andon-node.solid::before {
+  background: var(--andon-amber);
+}
+
+/* Andon fault status banner (Slide 17) */
+.andon-fault-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #241012;
+  border: 1px solid #7f1d1d;
+  padding: 0.5rem 0.9rem;
+  font-family: var(--tn-font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: #fca5a5;
+  text-transform: uppercase;
+}
+
+.andon-fault-dot {
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  background: var(--andon-red);
+  margin-right: 0.6rem;
+  vertical-align: middle;
+}
+
+/* Architectural callout strip (left amber bar, no rounded pill) */
+.andon-callout {
+  border-left: 3px solid var(--andon-amber);
+  background: #151719;
+  padding: 0.9rem 1.25rem;
+}
+
+.andon-callout.red { border-left-color: var(--andon-red); }
+.andon-callout.green { border-left-color: var(--andon-green); }
+
+/* Industrial console window (replaces macOS traffic-light chrome) */
+.tn-console {
+  background: #141618 !important;
+  border: 1px solid var(--andon-line) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: auto;
+  max-height: 410px;
+}
+
+.tn-console-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.45rem 0.85rem;
+  background: #181a1d !important;
+  border-bottom: 1px solid var(--andon-line);
+  font-family: var(--tn-font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--andon-muted);
+}
+
+.tn-console pre.slidev-code {
+  border: none !important;
+  margin: 0 !important;
+}
