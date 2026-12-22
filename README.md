@@ -20,6 +20,7 @@ Everything on [ghislain.dev](https://ghislain.dev) in one repository: the site p
 | Agents, Skills & MCP Servers: a practical 101 | Talk, 2026 | [`decks/agents-skills-101`](decks/agents-skills-101) | [slides](https://ghislain.dev/slides/agents-skills-101/) |
 | Introduction to Testcontainers | Talk, 2026 | [`decks/testcontainers`](decks/testcontainers) | [slides](https://ghislain.dev/slides/testcontainers/) |
 | Keep your minions in line: behavioural testing for AI skills | Talk, 2026 | [`decks/keep-your-minions-in-line`](decks/keep-your-minions-in-line) | [slides](https://ghislain.dev/slides/keep-your-minions-in-line/) |
+| Test the Factory, Not Just the Car: quality control for AI-driven software development | Talk, Test Automation Days 2026 | [`decks/test-the-factory`](decks/test-the-factory) | [slides](https://ghislain.dev/slides/test-the-factory/) |
 
 Every deck has its own `package.json` and assets, so decks can stay on different Slidev versions. The decks are [npm workspaces](https://docs.npmjs.com/cli/using-npm/workspaces) with one `package-lock.json` at the root: shared dependencies are installed once.
 

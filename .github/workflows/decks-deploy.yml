@@ -46,6 +46,10 @@ jobs:
             server-dir: public_html/slides/keep-your-minions-in-line
             url: https://ghislain.dev/slides/keep-your-minions-in-line
             check: "/ 5"
+          - deck: test-the-factory
+            server-dir: public_html/slides/test-the-factory
+            url: https://ghislain.dev/slides/test-the-factory
+            check: "/ 5"
     environment:
       name: production
       url: ${{ matrix.url }}/

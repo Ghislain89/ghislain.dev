@@ -31,6 +31,7 @@ jobs:
           - agents-skills-101
           - testcontainers
           - keep-your-minions-in-line
+          - test-the-factory
     steps:
       - uses: actions/checkout@v7
 
