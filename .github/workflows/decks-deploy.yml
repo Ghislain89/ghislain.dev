@@ -46,6 +46,10 @@ jobs:
             server-dir: public_html/slides/keep-your-minions-in-line
             url: https://ghislain.dev/slides/keep-your-minions-in-line
             check: "/ 5"
+          - deck: building-ai-skills
+            server-dir: public_html/slides/building-ai-skills
+            url: https://ghislain.dev/slides/building-ai-skills
+            check: "/ 5"
     environment:
       name: production
       url: ${{ matrix.url }}/

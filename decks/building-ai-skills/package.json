@@ -1,0 +1,17 @@
+{
+  "name": "building-ai-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev slides.md --open",
+    "build": "slidev build slides.md --base /slides/building-ai-skills/ && node ../../scripts/write-htaccess.mjs dist",
+    "export": "slidev export slides.md"
+  },
+  "devDependencies": {
+    "@iconify-json/logos": "^1.2.21",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@slidev/cli": "53.5.1",
+    "playwright-chromium": "^1.66.1"
+  }
+}
