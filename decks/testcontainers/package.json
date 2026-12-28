@@ -11,7 +11,7 @@
   "devDependencies": {
     "@iconify-json/logos": "^1.2.21",
     "@iconify-json/simple-icons": "^1.2.107",
-    "@slidev/cli": "^53.5.1",
+    "@slidev/cli": "^53.5.2",
     "playwright-chromium": "^1.66.1"
   }
 }
