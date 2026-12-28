@@ -8,10 +8,10 @@
   --tn-bg-dark: #141618;
   --tn-surface: #181a1d;
   --tn-border: #26292c;
-  --tn-fg: #d6d3cd;
+  --tn-fg: #dcd9d3;
   --tn-fg-bright: #f2efe9;
-  --tn-fg-dim: #9a9da3;
-  --tn-muted: #767a81;
+  --tn-fg-dim: #b2b6bc;
+  --tn-muted: #969ba3;
 
   --tn-blue: #f2efe9;
   --tn-cyan: #e5a93c;
@@ -31,7 +31,7 @@
   --andon-line: #26292c;
   --andon-line-strong: #383c42;
   --andon-ink: #f2efe9;
-  --andon-muted: #8b8e93;
+  --andon-muted: #9a9fa7;
   --andon-amber: #f59e0b;
   --andon-red: #ef4444;
   --andon-green: #22c55e;
@@ -59,6 +59,14 @@
   letter-spacing: -0.025em;
   line-height: 1.15;
   margin-bottom: 0.5rem;
+}
+
+.slidev-layout h1 code {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  font-size: 0.92em;
+  color: var(--andon-amber) !important;
 }
 
 .slidev-layout h2 {
@@ -369,7 +377,18 @@
   color: var(--andon-muted);
 }
 
-.tn-console pre.slidev-code {
+.tn-console-bar span {
+  width: auto !important;
+  height: auto !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.tn-console pre,
+.tn-console .slidev-code-wrapper,
+.tn-console pre.slidev-code,
+.tn-console pre.shiki {
   border: none !important;
   margin: 0 !important;
+  background: transparent !important;
 }
